@@ -2,9 +2,9 @@
 
 **AAAI 2027 · CCF-A**
 
-Enyi Shi, Fei Shen<sup>†</sup>, Chuancheng Shi, Linxia Zhu, Shuyi Miao, Jinhui Tang<sup>*</sup>, Tat-Seng Chua
+Enyi Shi, Fei Shen<sup>†</sup>, Chuancheng Shi, Linxia Zhu, Shuyi Miao, Jinhui Tang<sup>✉</sup>, Tat-Seng Chua
 
-<sup>†</sup> Project Lead &nbsp; <sup>*</sup> Corresponding Author
+<sup>†</sup> Project Lead &nbsp; <sup>✉</sup> Corresponding Author
 
 [Paper](https://arxiv.org/abs/2607.27917) | [PDF](https://arxiv.org/pdf/2607.27917)
 
