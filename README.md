@@ -4,7 +4,7 @@
 
 Enyi Shi, Fei Shen, Chuancheng Shi, Linxia Zhu, Shuyi Miao, Jinhui Tang, Tat-Seng Chua
 
-[Paper (arXiv)](https://arxiv.org/abs/2607.27917) | [PDF](https://arxiv.org/pdf/2607.27917)
+[Paper](https://arxiv.org/abs/2607.27917)
 
 ## 🔥 News
 
