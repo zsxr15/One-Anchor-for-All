@@ -10,7 +10,8 @@ Enyi Shi, Fei Shen<sup>†</sup>, Chuancheng Shi, Linxia Zhu, Shuyi Miao, Jinhui
 
 ## 🔥 News
 
-- **[2026.12.01]** 🎉 *One Anchor for All* has been accepted to the **AAAI 2027 Main Track (CCF-A, acceptance rate: 13.19%)**!
+- **[2026.12.01]** 🎉 *One Anchor for All* has been accepted to the **AAAI 2027 Main Track**!<br>
+  **CCF-A · Acceptance rate: 13.19%**
 
 ## Abstract
 
